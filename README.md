@@ -202,3 +202,4 @@ The selected frames in `01_structures/` are sufficient to reproduce every figure
 - The absolute melting temperature obtained with this potential is tied to its PBE reference and would  
   shift with a different exchange-correlation functional; the sequence of mechanistic events reported in  
   the paper would not.
+  README-licence-section.md
