@@ -1,0 +1,46 @@
+Data licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Hongbin Zhang, Mengru Huang, Haichao Li, Zijun Meng,
+Senze Gu, Lina Xu, Hongping Xiao and Guoyong Fang
+
+This licence applies to the data in this repository, namely 01_structures/,
+04_data/ and _filelist.tsv.
+
+You are free to:
+
+Share - copy and redistribute the material in any medium or format.
+Adapt - remix, transform, and build upon the material for any purpose,
+even commercially.
+
+Under the following terms:
+
+Attribution - You must give appropriate credit, provide a link to this
+licence, and indicate if changes were made. You may do so in any reasonable
+manner, but not in any way that suggests the licensor endorses you or your
+use.
+
+No additional restrictions - You may not apply legal terms or technological
+measures that legally restrict others from doing anything the licence
+permits.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Please cite the article this archive accompanies when you use these data:
+
+H. Zhang, M. Huang, H. Li, Z. Meng, S. Gu, L. Xu, H. Xiao and G. Fang,
+Revealing Phase Transition Mechanism of GaAs Nanoparticle via Machine
+Learning Molecular Dynamics Simulation, Phys. Chem. Chem. Phys., 2026,
+DOI: 10.1039/XXXXXXXXXX [fill in once assigned]
+
+NOT COVERED BY THIS LICENCE
+02_inputs/ and 03_scripts/ are software and are licensed under the MIT
+Licence; see the file LICENSE.
+
+05_model/GaAs_0-3050K_0-50000bar_7045frame_train800w_AddVirial.pb is the
+GaAs model of the universal IIB-VIA semiconductor potential set of
+Liu et al. (ref. 24 of the paper). It is reproduced here unmodified, with
+its original MD5 sum, only so that the simulations can be repeated.
+Copyright in this file remains with its original authors and it is not
+covered by either licence above. Please obtain it from its original
+release and observe the terms stated there.
