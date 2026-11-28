@@ -202,43 +202,27 @@ The selected frames in `01_structures/` are sufficient to reproduce every figure
 - The absolute melting temperature obtained with this potential is tied to its PBE reference and would  
   shift with a different exchange-correlation functional; the sequence of mechanistic events reported in  
   the paper would not.
+
  
 ## Licence
 
-This repository contains both code and data, which are released under two
-different licences.
-Path
-Content
-Licence
-02_inputs/
-LAMMPS input files
-MIT, see LICENSE
-03_scripts/
-Post-processing scripts (Python 3)
-MIT, see LICENSE
-01_structures/
-Input and selected configurations
-CC BY 4.0, see DATA-LICENSE
-04_data/
-Numerical data underlying the figures
-CC BY 4.0, see DATA-LICENSE
-_filelist.tsv
-Path, size and MD5 of every file
-CC BY 4.0, see DATA-LICENSE
-05_model/
-Interatomic potential
-not covered - see below
-05_model/GaAs_0-3050K_0-50000bar_7045frame_train800w_AddVirial.pb is the
-GaAs model of the universal IIB-VIA semiconductor potential set of Liu et al.
-(ref. 24 of the paper). It is reproduced here unmodified, with its original
-MD5 sum, only so that the runs can be repeated. Copyright in this file remains
-with its original authors and it is not covered by either licence above;
-please obtain it from its original release and observe the terms stated there.
-In short: use the code freely under MIT, reuse the data freely under CC BY 4.0
-with attribution, and treat the potential file as third-party material.
+This repository contains both code and data, which are released under two different licences.
+
+| Path | Content | Licence |
+|---|---|---|
+| `02_inputs/` | LAMMPS input files | MIT, see [LICENSE](LICENSE) |
+| `03_scripts/` | Post-processing scripts (Python 3) | MIT, see [LICENSE](LICENSE) |
+| `01_structures/` | Input and selected configurations | CC BY 4.0, see [DATA-LICENSE](DATA-LICENSE.txt) |
+| `04_data/` | Numerical data underlying the figures | CC BY 4.0, see [DATA-LICENSE](DATA-LICENSE.txt) |
+| `_filelist.tsv` | Path, size and MD5 of every file | CC BY 4.0, see [DATA-LICENSE](DATA-LICENSE.txt) |
+| `05_model/` | Interatomic potential | **not covered** - see below |
+
+`05_model/GaAs_0-3050K_0-50000bar_7045frame_train800w_AddVirial.pb` is the GaAs model of the universal IIB-VIA semiconductor potential set of Liu et al. (ref. 24 of the paper). It is reproduced here unmodified, with its original MD5 sum, only so that the runs can be repeated. Copyright in this file remains with its original authors and it is not covered by either licence above; please obtain it from its original release and observe the terms stated there.
+
+In short: **use the code freely under MIT, reuse the data freely under CC BY 4.0 with attribution, and treat the potential file as third-party material.**
+
 If you use this archive, please cite the article it accompanies:
-H. Zhang, M. Huang, H. Li, Z. Meng, S. Gu, L. Xu, H. Xiao and G. Fang,
-Revealing Phase Transition Mechanism of GaAs Nanoparticle via Machine
-Learning Molecular Dynamics Simulation, Phys. Chem. Chem. Phys., 2026,
-> DOI: 10.1039/10.1039/D6CP03351B
+
+> H. Zhang, M. Huang, H. Li, Z. Meng, S. Gu, L. Xu, H. Xiao and G. Fang, Revealing Phase Transition Mechanism of GaAs Nanoparticle via Machine Learning Molecular Dynamics Simulation, *Phys. Chem. Chem. Phys.*, 2026, DOI: 10.1039/D6CP03351B
+
 
